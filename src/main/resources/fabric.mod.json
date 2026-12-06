@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "peand",
+  "version": "${version}",
+  "name": "Peand",
+  "description": "Throws a Wind Charge with no tick delay when switching from an Ender Pearl while holding right-click, then returns to the normal tick delay after 1 Wind Charge.",
+  "authors": [
+    "Custom"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.peand.PeandMod"
+    ]
+  },
+  "mixins": [
+    "peand.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
